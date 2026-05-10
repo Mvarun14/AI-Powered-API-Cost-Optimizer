@@ -126,4 +126,4 @@ The validation layer (`src/lib/auth.js`) — email format, password strength, in
 
 ---
 
-© MMXXVI TokenLens, Inc. · Built with Claude.
+
